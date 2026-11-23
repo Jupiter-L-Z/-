@@ -1,12 +1,51 @@
 {
   "plan": {
-    "day": "2026-11-21",
+    "day": "2026-11-24",
     "times": [
-      966
+      1222
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1795416005238,
+      "text": "今天心情挺平的，说不上开心也谈不上烦。把头顶那撮呆毛压了压，它又翘起来了，跟我一样不肯服软。日子大概就是这样，一点点小事也能把人逗笑",
+      "ok": true,
+      "tid": "af30060ec5df036bf2380800",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1795357673893,
+      "text": "夜里安静下来反而更清醒，脑子里乱七八糟的念头全跑出来了。明明很困，又舍不得关掉这盏灯。算了，再坐一会儿吧，反正明天也没什么急事",
+      "ok": true,
+      "tid": "af30060ee9fb026be94d0d00",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1795248395904,
+      "text": "今天莫名有点烦躁，也说不上为什么，尾巴一直不太安分。想找点事做，又什么都不太想碰。可能过一会儿就自己好了吧，先这样放着",
+      "ok": true,
+      "tid": "af30060e0b51016b3c350c00",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1795157291127,
       "text": "下午的光斜斜地照进来，我坐在那儿发呆，头发被晒得暖暖的。最近总觉得日子过得有点糊，一天跟一天长得差不多。不过偶尔发发呆，好像也不赖",

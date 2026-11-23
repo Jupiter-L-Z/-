@@ -30,7 +30,7 @@
       "level": "social",
       "createdAt": 1793685553198,
       "title": "QQ Ã‚Â· QQ Ã‚Â· Ã¥Ë†Â·Ã¦Å â€“Ã©Å¸Â³",
-      "model": "deepseek-official::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:1016983755": {
       "sessionId": "session-6e01e2a8-b076-4315-b046-79145923f89e",
@@ -70,7 +70,7 @@
       "level": "social",
       "createdAt": 1793689498675,
       "title": "QQ Ã§Â¾Â¤ Ã‚Â· Ã¥Â°ÂÃ¥â€ºÂ¢Ã¤Â½â€œÃ¯Â¼Ë†Ã¥â‚¬â€™Ã¨Â®Â¡Ã¦â€”Â¶48Ã¥Â¤Â©Ã¯Â¼â€°",
-      "model": "deepseek-account::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:779137146": {
       "sessionId": "session-dbd18e85-0dbb-4129-8fe4-40d140e1b660",
@@ -262,7 +262,7 @@
       "level": "chat",
       "createdAt": 1794046911406,
       "title": "QQ · 空间图文日记",
-      "model": "deepseek-account::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "private:2295677363": {
       "sessionId": "session-13a5e4a6-aeba-4ffa-9783-3edb0b0c30a6",
@@ -286,7 +286,7 @@
       "level": "social",
       "createdAt": 1794353557050,
       "title": "QQ · 鱼的心·主动念头",
-      "model": "deepseek-account::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "private:19147147": {
       "sessionId": "session-5f63b18b-4fe7-4de5-ba97-a1f74796b5bc",
