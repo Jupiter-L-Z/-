@@ -8,14 +8,6 @@
       "title": "QQ Ã‚Â· Ã§Â©ÂºÃ©â€”Â´Ã¦â€”Â¥Ã¨Â®Â°",
       "model": "gpt::gpt-6-astra::"
     },
-    "private:1450520453": {
-      "sessionId": "session-b334591d-397f-4f80-85b7-83957a970902",
-      "preset": "aurabot-private",
-      "level": "full",
-      "createdAt": 1795190271263,
-      "title": "QQ · è€å¤§私聊",
-      "model": "dj::deepseek-v4.1-flash::high"
-    },
     "system:bili": {
       "sessionId": "session-e1563c50-02ac-4331-9fe7-087472b2b00b",
       "preset": "aurabot-social",
@@ -30,15 +22,15 @@
       "level": "social",
       "createdAt": 1793685553198,
       "title": "QQ Ã‚Â· QQ Ã‚Â· Ã¥Ë†Â·Ã¦Å â€“Ã©Å¸Â³",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "group:1016983755": {
-      "sessionId": "session-6e01e2a8-b076-4315-b046-79145923f89e",
+      "sessionId": "session-4d0c18e6-8ccd-4d6d-ba6c-c8c88bd43a78",
       "preset": "aurabot-social",
       "level": "social",
-      "createdAt": 1793686167190,
-      "title": "QQ Ã§Â¾Â¤ Ã‚Â· Ã©â€¦â€™Ã©Â¦â€ ",
-      "model": "deepseek-official::deepseek-flash::high"
+      "createdAt": 1795790515917,
+      "title": "QQ 群 · 酒馆",
+      "model": "a123::gpt-6-astra::"
     },
     "system:purpose": {
       "sessionId": "session-077cf6e5-ea0f-44ee-aa46-6ccdee1ef92b",
@@ -70,7 +62,7 @@
       "level": "social",
       "createdAt": 1793689498675,
       "title": "QQ Ã§Â¾Â¤ Ã‚Â· Ã¥Â°ÂÃ¥â€ºÂ¢Ã¤Â½â€œÃ¯Â¼Ë†Ã¥â‚¬â€™Ã¨Â®Â¡Ã¦â€”Â¶48Ã¥Â¤Â©Ã¯Â¼â€°",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "group:779137146": {
       "sessionId": "session-dbd18e85-0dbb-4129-8fe4-40d140e1b660",
@@ -238,7 +230,7 @@
       "level": "social",
       "createdAt": 1793789103540,
       "title": "QQ 私聊 · 1327536037",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "group:904022857": {
       "sessionId": "session-d893389a-b61c-4424-b46e-2d5c87e8cb34",
@@ -286,7 +278,7 @@
       "level": "social",
       "createdAt": 1794353557050,
       "title": "QQ · 鱼的心·主动念头",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "private:19147147": {
       "sessionId": "session-5f63b18b-4fe7-4de5-ba97-a1f74796b5bc",
@@ -311,6 +303,14 @@
       "createdAt": 1795002523243,
       "title": "QQ · 子智能体调度",
       "model": "dj::deepseek-v4.1-flash::high"
+    },
+    "private:1450520453": {
+      "sessionId": "session-e24bd031-9985-4156-9506-32e62ad8d1ac",
+      "preset": "aurabot-private",
+      "level": "full",
+      "createdAt": 1795806351361,
+      "title": "QQ · 老大私聊",
+      "model": "deepseek-account::deepseek-flash::high"
     }
   }
 }

@@ -1,12 +1,64 @@
 {
   "plan": {
-    "day": "2026-11-24",
+    "day": "2026-11-30",
     "times": [
-      1222
+      1313
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1795775613199,
+      "text": "今天尾巴不怎么安分，心情也是，说不上坏就是有点燥。干脆什么都不干了，靠着椅子听着外面的动静。等这股劲儿自己散掉吧",
+      "ok": true,
+      "tid": "af30060e7d5c096b10c60000",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1795687369528,
+      "text": "天说暗就暗了，屋里还没开灯，我坐在半明半暗里晃神。这种时候最容易冒出些乱七八糟的想法，又懒得去理。等会儿开个灯，大概就好了",
+      "ok": false,
+      "tid": "",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "send_qzone_msg 失败：qzone publish failed: code=-3000 请先登录空间",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1795582798677,
+      "text": "中午那会儿莫名有点犯懒，什么事都想往后拖一拖。窗外的声音听得清清楚楚，人却一直没动。偶尔这样懒一下，好像也不算浪费吧",
+      "ok": true,
+      "tid": "af30060e4f6b066bb7670400",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1795522961335,
+      "text": "晚上忽然什么都不想管了，就想安安静静待着。手机翻来翻去也没什么好看的，脑子里倒是冒出些没头没尾的念头。这种时候最适合放空了，别的事明天再说",
+      "ok": true,
+      "tid": "af30060e9181056bb28a0200",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1795416005238,
       "text": "今天心情挺平的，说不上开心也谈不上烦。把头顶那撮呆毛压了压，它又翘起来了，跟我一样不肯服软。日子大概就是这样，一点点小事也能把人逗笑",

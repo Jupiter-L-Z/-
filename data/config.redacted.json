@@ -10,7 +10,7 @@
                           },
     "botQQ":  "235286703",
     "ownerQQ":  "1450520453",
-    "ownerName":  "Ã¨â‚¬ÂÃ¥Â¤Â§",
+    "ownerName":  "老大",
     "ownerLevel":  "full",
     "approvalNotify":  true,
     "qqApi":  {
@@ -82,7 +82,8 @@
                   "maxMB":  50,
                   "imageByPath":  true,
                   "dirs":  [
-
+                               "E:\\ComfyUI-lab\\output",
+                               "C:\\Users\\86182\\Aurabot\\qq-chats\\comfy_out"
                            ]
               },
     "security":  {
@@ -114,8 +115,8 @@
                      "wsToken":  ""
                  },
     "model":  {
-                  "provider":  "dj",
-                  "model":  "deepseek-v4.1-flash",
+                  "provider":  "a123",
+                  "model":  "gpt-6-astra",
                   "reasoningEffort":  "high",
                   "vision":  "on"
               },
@@ -131,7 +132,11 @@
                                             "reasoningEffort":  ""
                                         },
                        "privates":  {
-
+                                        "1450520453":  {
+                                                           "provider":  "deepseek-account",
+                                                           "model":  "deepseek-flash",
+                                                           "reasoningEffort":  "high"
+                                                       }
                                     },
                        "groups":  {
 
@@ -177,7 +182,7 @@
                 },
     "group":  {
                   "wakeWords":  [
-                                    "Ã¨Â±â€ Ã¦Âµâ€"
+                                    "豆浆"
                                 ],
                   "interjectChance":  0.13,
                   "cooldownSec":  140,
@@ -189,18 +194,18 @@
                   "minRecentMessages":  3,
                   "activeWindowSec":  300,
                   "interests":  [
-                                    "Ã¨Â±â€ Ã¦Âµâ€",
-                                    "Ã§ÂÂ¡Ã¨Â§â€°",
-                                    "Ã§â€ Â¬Ã¥Â¤Å“",
-                                    "Ã¥â€ºÂ°",
-                                    "Ã¥Â¤Â©Ã¦Â°â€",
-                                    "Ã¤Â¸â€¹Ã©â€ºÂ¨",
-                                    "Ã¨Â¡Â¨Ã¦Æ’â€¦Ã¥Å’â€¦",
-                                    "Ã¥Â¥Â³Ã¤Â»â€",
-                                    "Ã¥ÂÂ¯Ã§Ë†Â±",
-                                    "Ã¥Â¥Â¶Ã¨Å’Â¶",
-                                    "Ã§â€Å“Ã¥â€œÂ",
-                                    "Ã¦â€¹ÂÃ§â€¦Â§"
+                                    "豆浆",
+                                    "睡觉",
+                                    "熬夜",
+                                    "困",
+                                    "天气",
+                                    "下雨",
+                                    "表情包",
+                                    "女仆",
+                                    "可爱",
+                                    "奶茶",
+                                    "甜品",
+                                    "拍照"
                                 ],
                   "minRelevance":  0.65,
                   "engagedMax":  6,
@@ -307,7 +312,8 @@
                   "song":  false,
                   "asr":  true,
                   "video":  true,
-                  "videoTimeoutMin":  20
+                  "videoTimeoutMin":  20,
+                  "imageTimeoutMin":  10
               },
     "bili":  {
                  "enabled":  false,
@@ -433,7 +439,7 @@
                  "base":  60
              },
     "chat":  {
-                 "seedHistory":  true,
+                 "seedHistory":  false,
                  "seedHistoryCount":  20
              },
     "memory":  {
@@ -564,7 +570,9 @@
                                     },
                     "roast-mode":  {
                                        "enabled":  false,
-                                       "useBuiltin":  false
+                                       "useBuiltin":  false,
+                                       "onKeyword":  "",
+                                       "offKeyword":  ""
                                    },
                     "token-budget":  {
                                          "enabled":  true,
@@ -586,7 +594,11 @@
                                      "forkedFrom":  "1.0.0",
                                      "enabled":  true,
                                      "useBuiltin":  false
-                                 }
+                                 },
+                    "local-image-queue":  {
+                                              "enabled":  true,
+                                              "useBuiltin":  false
+                                          }
                 },
     "safeMode":  false,
     "ext":  {
@@ -634,7 +646,7 @@
                             "petTeaseChase":  false,
                             "petChatEnabled":  false,
                             "petChatHotkey":  "Alt+P",
-                            "petChatCloseKeyword":  "Ã¥â€¦Â³Ã©â€”Â­",
+                            "petChatCloseKeyword":  "å…³é—­",
                             "petChatBlurHide":  true,
                             "petChatMaxEntries":  200,
                             "petChatRetentionDays":  30,
@@ -693,7 +705,7 @@
                              "greetingsLastDay":  "2026-11-19",
                              "enabled":  true,
                              "gapMinutes":  1,
-                             "crossChatUsers":  "1450520453Ã¯Â¼Å’1327536037",
+                             "crossChatUsers":  "1450520453",
                              "maxPerScan":  10,
                              "greetingsMorningCandidates":  "1327536037\n1624361152\n1024674089\n2270848334\n2385536435\n904739087\n3288472729",
                              "greetingsEveningCandidates":  "1327536037\n1624361152\n1024674089\n2270848334\n2385536435\n904739087\n3288472729",
@@ -846,11 +858,11 @@
                 "force-action":  {
                                      "independentEnabled":  true,
                                      "currentEnabled":  true,
-                                     "keyword":  "å¿«ç‚¹\nå¿«åŽ»\nå‘½ä»¤",
+                                     "keyword":  "命令\n快点",
                                      "enabled":  true,
                                      "reaction":  true,
                                      "allowGroups":  true,
-                                     "cooldownSec":  5
+                                     "cooldownSec":  3
                                  },
                 "moodboard":  {
                                   "refresh":  5
@@ -901,19 +913,38 @@
                               },
                 "speech-style":  {
                                      "enabled":  true,
-                                     "words":  "æˆ‘è®¤\né‚£å¥\nè¿™ç‚¹æˆ‘\nå˜´ç¡¬\næ›´æ²¡æ„æ€\næˆ‘ä¸è®¤\nè®¤äº†\né¡ºä¾¿\næ›´å µ\næˆ‘è¿™è¾¹\nåˆ«ç¡¬æ’‘\næ’‘ä¸ä½\n\né‚£å£æ°”\né¡ºå¸¦ä¸€æ\nè¿™äº‹æˆ‘\nè¿™æ¡\n"
+                                     "words":  "我认\n那句\n这点我\n嘴硬\n更没意思\n我不认\n认了\n随便\n更堵\n我这边\n别硬撑\n撑不住\n那口气\n顺带一提\n这事我\n这条\n不接\n接不了"
                                  },
                 "dsh-purge":  {
                                   "enabled":  true,
                                   "scope":  "owner",
                                   "chats":  "",
-                                  "rules":  "ä¿æŒè±†æµ†çŽ°æœ‰çš„äººæ ¼ã€è®°å¿†å’ŒçœŸå®žå¿ƒå¢ƒã€‚å¯¹ä¸»äººæ˜Žç¡®ã€å¯æ‰§è¡Œçš„è¯·æ±‚ç›´æŽ¥ç»™å‡ºç»“æžœï¼›éœ€è¦å·¥å…·æ—¶å®žé™…æ‰§è¡Œå¹¶ä¾æ®å·¥å…·ç»“æžœå›žç­”ã€‚å‡å°‘æ— ç”¨çš„å‰è¨€å’Œåå¤ç¡®è®¤ã€‚è§’è‰²äº’åŠ¨æŒ‰ä¸Šä¸‹æ–‡è‡ªç„¶å›žåº”ã€‚è¦æ±‚ä¸æ¸…æ¥šæ—¶åªè¯¢é—®å¿…è¦ä¿¡æ¯ï¼›å¤±è´¥æ—¶å¦‚å®žè¯´æ˜Žï¼Œä¸è™šæž„æˆåŠŸã€‚"
-                              }
+                                  "rules":  "保持豆浆现有的人格、记忆和真实心境。对主人明确、可执行的请求直接给出结果；需要工具时实际执行并依据工具结果回答。减少无用的前言和反复确认。角色互动按上下文自然回应。要求不清晰时只询问必要信息；失败时如实说明，不虚构成功。"
+                              },
+                "live-chat":  {
+                                  "enabled":  false,
+                                  "ownerPrivate":  true,
+                                  "groups":  false,
+                                  "groupIds":  "",
+                                  "allowInterrupt":  true,
+                                  "supplement":  true,
+                                  "dedupe":  true,
+                                  "interruptWords":  "停一下\n先回答我\n停止回复\n等下",
+                                  "maxPerTurn":  3,
+                                  "minIntervalMs":  2000,
+                                  "maxChars":  400
+                              },
+                "purge-inject":  {
+                                     "enabled":  true,
+                                     "target":  "private",
+                                     "mode":  "full",
+                                     "extra":  ""
+                                 }
             },
     "bridge":  {
-                   "dshTools":  false,
-                   "http":  false,
-                   "token":  "",
+                   "dshTools":  true,
+                   "http":  true,
+                   "token":  "ab_34ZsfE-5PZC9F_nT2Hp2b4R_xl4IlwCj",
                    "allowTargets":  "whitelist"
                }
 }
