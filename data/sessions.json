@@ -110,7 +110,7 @@
       "level": "social",
       "createdAt": 1793695201060,
       "title": "QQ Ã‚Â· QQ Ã‚Â· Ã§Â©ÂºÃ©â€”Â´Ã¤Âºâ€™Ã¥Å Â¨",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "system:ext-pet": {
       "sessionId": "session-ad3639d6-5b8e-40ee-8d9e-c456ce0c3678",
@@ -254,7 +254,7 @@
       "level": "chat",
       "createdAt": 1794046911406,
       "title": "QQ · 空间图文日记",
-      "model": "dj::deepseek-v4.1-flash::high"
+      "model": "a123::gpt-6-astra::"
     },
     "private:2295677363": {
       "sessionId": "session-13a5e4a6-aeba-4ffa-9783-3edb0b0c30a6",
