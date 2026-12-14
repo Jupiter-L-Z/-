@@ -115,8 +115,8 @@
                      "wsToken":  ""
                  },
     "model":  {
-                  "provider":  "a123",
-                  "model":  "gpt-6-astra",
+                  "provider":  "deepseek-account",
+                  "model":  "deepseek-flash",
                   "reasoningEffort":  "high",
                   "vision":  "on"
               },
@@ -936,7 +936,7 @@
                               },
                 "purge-inject":  {
                                      "enabled":  true,
-                                     "target":  "private",
+                                     "target":  "both",
                                      "mode":  "full",
                                      "extra":  ""
                                  }

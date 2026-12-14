@@ -1,12 +1,51 @@
 {
   "plan": {
-    "day": "2026-12-12",
+    "day": "2026-12-15",
     "times": [
-      809
+      933
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1797239622375,
+      "text": "今天脑袋里安静得出奇，连平时那些乱七八糟的小念头都没来打扰我。刚开始还有点不习惯，后来发现这样也蛮舒服的，就让我空一会儿吧",
+      "ok": true,
+      "tid": "af30060e46b31f6b118d0400",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797148097240,
+      "text": "我今天有点词穷，偏偏又想冒个泡。没什么特别想讲的，也没有非要感慨的事，就是觉得随便留下几句话挺好。连这点小心思都要凑够一段，突然觉得自己有点好笑",
+      "ok": true,
+      "tid": "af30060ec24d1e6ba0b20100",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797053399829,
+      "text": "我现在有点期待，又说不清到底在期待什么，好像随时会冒出一件有意思的小事。光是这么想着，心情就轻快了一点。暂时没有新鲜事也没关系，这份莫名的兴致我先留着啦",
+      "ok": false,
+      "tid": "",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "send_qzone_msg 失败：没连上 QQ 网关",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1796998304626,
       "text": "我现在有点想任性，什么都想凭喜欢来，连理由都懒得找。说出来又觉得自己挺幼稚，可这点小脾气还蛮讨我喜欢的。今天就不装成熟了，允许自己得意那么一小会儿",
