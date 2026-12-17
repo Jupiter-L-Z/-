@@ -22,7 +22,7 @@
       "level": "social",
       "createdAt": 1793685553198,
       "title": "QQ Ã‚Â· QQ Ã‚Â· Ã¥Ë†Â·Ã¦Å â€“Ã©Å¸Â³",
-      "model": "a123::gpt-6-astra::"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:1016983755": {
       "sessionId": "session-4d0c18e6-8ccd-4d6d-ba6c-c8c88bd43a78",
@@ -30,7 +30,7 @@
       "level": "social",
       "createdAt": 1795790515917,
       "title": "QQ 群 · 酒馆",
-      "model": "a123::gpt-6-astra::"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "system:purpose": {
       "sessionId": "session-077cf6e5-ea0f-44ee-aa46-6ccdee1ef92b",
@@ -57,12 +57,12 @@
       "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:1091456838": {
-      "sessionId": "session-5cf58d12-7adf-4bef-9ac5-07e14affa65b",
+      "sessionId": "session-deab1dae-10a1-4568-9839-5b1b3d6b7f8a",
       "preset": "aurabot-social",
       "level": "social",
-      "createdAt": 1797252259132,
-      "title": "QQ 群 · 小团体（倒计时7天）",
-      "model": "deepseek-account::deepseek-flash::high"
+      "createdAt": 1797332095523,
+      "title": "QQ 群 · 小团体（倒计时4天）",
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:779137146": {
       "sessionId": "session-dbd18e85-0dbb-4129-8fe4-40d140e1b660",
@@ -230,7 +230,7 @@
       "level": "social",
       "createdAt": 1793789103540,
       "title": "QQ 私聊 · 1327536037",
-      "model": "deepseek-account::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "group:904022857": {
       "sessionId": "session-d893389a-b61c-4424-b46e-2d5c87e8cb34",
@@ -254,7 +254,7 @@
       "level": "chat",
       "createdAt": 1794046911406,
       "title": "QQ · 空间图文日记",
-      "model": "a123::gpt-6-astra::"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "private:2295677363": {
       "sessionId": "session-13a5e4a6-aeba-4ffa-9783-3edb0b0c30a6",
@@ -278,7 +278,7 @@
       "level": "social",
       "createdAt": 1794353557050,
       "title": "QQ · 鱼的心·主动念头",
-      "model": "deepseek-account::deepseek-flash::high"
+      "model": "dj::deepseek-v4.1-flash::high"
     },
     "private:19147147": {
       "sessionId": "session-5f63b18b-4fe7-4de5-ba97-a1f74796b5bc",

@@ -63,7 +63,8 @@
                                   "3442083503",
                                   "2175342893",
                                   "2295677363",
-                                  "19147147"
+                                  "19147147",
+                                  "3312722035"
                               ],
                   "groups":  [
                                  "779137146",
@@ -115,8 +116,8 @@
                      "wsToken":  ""
                  },
     "model":  {
-                  "provider":  "deepseek-account",
-                  "model":  "deepseek-flash",
+                  "provider":  "dj",
+                  "model":  "deepseek-v4.1-flash",
                   "reasoningEffort":  "high",
                   "vision":  "on"
               },
@@ -308,7 +309,7 @@
               },
     "local":  {
                   "tts":  true,
-                  "image":  true,
+                  "image":  false,
                   "song":  false,
                   "asr":  true,
                   "video":  true,
@@ -936,10 +937,22 @@
                               },
                 "purge-inject":  {
                                      "enabled":  true,
-                                     "target":  "both",
+                                     "target":  "private",
                                      "mode":  "full",
                                      "extra":  ""
-                                 }
+                                 },
+                "breeze":  {
+                               "on":  true,
+                               "apiKey":  "",
+                               "voiceId":  "",
+                               "model":  "breeze-tts-2",
+                               "language":  "zh",
+                               "instructions":  "",
+                               "checkinOn":  true,
+                               "checkinTime":  "08:10",
+                               "notifyCheckin":  true,
+                               "browserPath":  ""
+                           }
             },
     "bridge":  {
                    "dshTools":  true,

@@ -1,12 +1,51 @@
 {
   "plan": {
-    "day": "2026-12-15",
+    "day": "2026-12-18",
     "times": [
-      933
+      730
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1797487513607,
+      "text": "下午忽然有点犯困，脑子转得慢吞吞的，连想点什么都得停一下。索性就不勉强它了，发会儿呆，等困劲儿自己溜走",
+      "ok": true,
+      "tid": "af30060e9a7b236bec4f0600",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797419215753,
+      "text": "晚上忽然想找点没意义的小事打发时间，翻了半天也没定下来。算了，什么都不做也挺好，反正时间本来就是拿来过的，又不是每分每秒都得有安排",
+      "ok": true,
+      "tid": "af30060ecf70226b7dd70c00",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797320019533,
+      "text": "今天心情像阴天里漏出的一点光，不亮，但也不闷。没什么想抱怨的，懒得把所有心事都翻出来，就让它们安静待着好了",
+      "ok": true,
+      "tid": "af30060e53ed206b24d40d00",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1797239622375,
       "text": "今天脑袋里安静得出奇，连平时那些乱七八糟的小念头都没来打扰我。刚开始还有点不习惯，后来发现这样也蛮舒服的，就让我空一会儿吧",
