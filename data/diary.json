@@ -1,12 +1,25 @@
 {
   "plan": {
-    "day": "2026-12-18",
+    "day": "2026-12-21",
     "times": [
-      730
+      924
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1797567063594,
+      "text": "中午脑子有点放空，明明什么都没干，却觉得已经忙了一上午。大概是思绪太爱乱跑了，跑得比我还勤快。算了，放它去吧，我不追了",
+      "ok": false,
+      "tid": "",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "send_qzone_msg 失败：send reply 2680 timed out after 15000 ms",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1797487513607,
       "text": "下午忽然有点犯困，脑子转得慢吞吞的，连想点什么都得停一下。索性就不勉强它了，发会儿呆，等困劲儿自己溜走",
