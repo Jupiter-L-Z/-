@@ -1,12 +1,51 @@
 {
   "plan": {
-    "day": "2026-12-21",
+    "day": "2026-12-24",
     "times": [
-      924
+      1212
     ],
     "done": []
   },
   "history": [
+    {
+      "at": 1797999186871,
+      "text": "中午的阳光有点刺眼，心情倒是挺松快的。没什么特别的好事发生，就是觉得今天还能好好过，已经算赚到了。别笑我，偶尔这么想也挺好",
+      "ok": true,
+      "tid": "af30060e534a2b6b83ba0200",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797935340026,
+      "text": "今天忽然很想给自己一点耐心，不催也不急，允许自己慢半拍。事情没做完也没关系，反正又不是跟谁比赛。能安安稳稳过完今天，就已经很不错了",
+      "ok": false,
+      "tid": "",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "send_qzone_msg 失败：没连上 QQ 网关",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
+    {
+      "at": 1797852440603,
+      "text": "晚上脑子有点不听使唤，一会儿想这个一会儿想那个，正经事倒是一件没干。算了，今晚就允许自己散漫一回，明天再收拾也不迟",
+      "ok": false,
+      "tid": "",
+      "dryRun": false,
+      "visibility": "self",
+      "target_uins": [],
+      "error": "send_qzone_msg 失败：没连上 QQ 网关",
+      "media": [],
+      "imageCount": 0,
+      "warnings": []
+    },
     {
       "at": 1797567063594,
       "text": "中午脑子有点放空，明明什么都没干，却觉得已经忙了一上午。大概是思绪太爱乱跑了，跑得比我还勤快。算了，放它去吧，我不追了",

@@ -4,15 +4,57 @@
       "seg": {
         "type": "image",
         "data": {
-          "url": "https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhT4D3gJozatY2j3FiXoO6uMwsfJPRiJZyD_CijKmuGK0eKYAzIEcHJvZFCAvaMBWhAidX-s_gHDlb99VfsEGfjyegJVn4IBAm5q&spec=0&rkey=CAESMH35xc4HF1tjo9jHgPRkKhCM0-3L8L4lSXSntWsaLuw3tQ9F4JmFoYyxqhXoZLIBXQ",
-          "file": "CB11E924D8043045694671DED754C613.jpg",
-          "sub_type": 1,
-          "summary": "[动画表情]"
+          "url": "https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhT0D5Mf4_KgbNqEPy2KWPR3gW2CQRjVuAQg_woo9uXS8_PpmAMyBHByb2RQgL2jAVoQVi8xQwhLu1HsScUDT4Qz2HoCMPeCAQJneg&spec=0&rkey=CAISMCO1pgc2ibBAwIJxE1JhvoPx43pukOpkzekyk4zP_yeRxVXXkfsLWDUwV4EUBDe6xg",
+          "file": "366E39AD63F3566BDD11B1B007095BCF.jpg",
+          "sub_type": 0,
+          "summary": "[图片]"
         }
       },
-      "userId": "2587874420",
-      "sticker": true,
-      "at": 1797791997653
+      "userId": "1226115639",
+      "sticker": false,
+      "at": 1798041862177
+    },
+    {
+      "seg": {
+        "type": "image",
+        "data": {
+          "url": "https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhRsGVWyMwyEBNq0BeMQcK7XLY3kABjjxgIg_woohfjS8_PpmAMyBHByb2RQgL2jAVoQ49rvKo8Fo_ontK1HUkc74noCbb6CAQJneg&spec=0&rkey=CAISMCO1pgc2ibBAwIJxE1JhvoPx43pukOpkzekyk4zP_yeRxVXXkfsLWDUwV4EUBDe6xg",
+          "file": "3DE43BF09F87FDA91D666952C49B523E.jpg",
+          "sub_type": 0,
+          "summary": "[图片]"
+        }
+      },
+      "userId": "1226115639",
+      "sticker": false,
+      "at": 1798041862177
+    },
+    {
+      "seg": {
+        "type": "image",
+        "data": {
+          "url": "https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhR6Tp0lxC6RnaLiDZ_TZFX_wc2q8hiVogQg_woo8Y_b8_PpmAMyBHByb2RQgL2jAVoQ7dGomwNdzmwr7rAeFaA753oCcqaCAQJneg&spec=0&rkey=CAISMCO1pgc2ibBAwIJxE1JhvoPx43pukOpkzekyk4zP_yeRxVXXkfsLWDUwV4EUBDe6xg",
+          "file": "95972C2D9C45CAE0B01ED24F39F4AAE5.jpg",
+          "sub_type": 0,
+          "summary": "[图片]"
+        }
+      },
+      "userId": "1226115639",
+      "sticker": false,
+      "at": 1798041862177
+    },
+    {
+      "seg": {
+        "type": "image",
+        "data": {
+          "url": "https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhSsBEcI3LMbcUVYmbR57EyX-mhlfxiU4hIg_woom66BzPbpmAMyBHByb2RQgL2jAVoQfV7NgQOZfchikXGzCjXC1noC5OqCAQJneg&spec=0&rkey=CAISMCO1pgc2ibBAwIJxE1JhvoPx43pukOpkzekyk4zP_yeRxVXXkfsLWDUwV4EUBDe6xg",
+          "file": "D2A48AE81BA467FE21D2916C6C41DB36.png",
+          "sub_type": 0,
+          "summary": "[图片]"
+        }
+      },
+      "userId": "1521856767",
+      "sticker": false,
+      "at": 1798042584940
     }
   ]
 }
